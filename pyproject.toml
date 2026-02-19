@@ -1,0 +1,11 @@
+[project]
+name = "qdrant-essentials"
+version = "0.1.0"
+description = "Qdrant essentials - learning notebooks"
+requires-python = ">=3.13"
+dependencies = [
+    "dotenv>=0.9.9",
+    "qdrant-client>=1.16.2",
+    "jupyter",
+    "ipykernel",
+]
